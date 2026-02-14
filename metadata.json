@@ -1,0 +1,8 @@
+{
+  "name": "Copy of CoinQuest: Task Earning Platform",
+  "description": "A high-performance task-earning platform where users complete AI-generated challenges to earn virtual coins, featuring a modern dashboard and real-time verification.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
